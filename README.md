@@ -2,6 +2,13 @@
 
 A way to describe how an image works, not how it looks. Ninety techniques, each with a definition, why it works, how to spot it and when it fails. Most also note the neighbors they get confused with. Version 1.6.
 
+<picture>
+  <source media="(max-width: 700px)" srcset="docs/one-egg-phone.svg">
+  <img src="docs/one-egg.svg" alt="One egg drawn eight ways, two for each question. What is different here? Scale disparity: a tiny hen beside a giant egg. Isolation in void: one small egg in an empty violet field. What belongs together? Face schema: two eggs and a banana that make a smiling face. Connection: four eggs hanging from one mobile. Where do I look next? Gaze cue: a hen looking at an egg. Leading lines: stripes that run to an egg. What does this mean beyond what I see? Form substitution: an egg on a golf tee, with a club behind it. Implied presence: an empty shell, and footprints walking away.">
+</picture>
+
+One egg, eight of the ninety techniques. Violet marks the part that does the work.
+
 Published by GoodGlyph Studio under CC BY 4.0.
 
 ## Who it is for
